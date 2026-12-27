@@ -9,7 +9,7 @@ package main
 import (
 	"fmt"
 
-	saleai "github.com/hitechcloudvn/hitechcloud-sale-ai-sdk/go"
+	saleai "github.com/hitechcloudvn/hitechcloud-sale-ai-sdk/sdk/go"
 )
 
 func main() {

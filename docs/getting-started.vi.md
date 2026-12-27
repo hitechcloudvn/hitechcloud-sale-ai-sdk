@@ -21,7 +21,7 @@ nhắn trên nhiều kênh (Facebook Messenger, Instagram, Zalo, Website).
 | Node.js / TS | `npm install @hitechcloudvn/sale-ai-sdk` |
 | Python | `pip install hitechcloud-sale-ai` |
 | PHP | `composer require hitechcloudvn/sale-ai-sdk` |
-| Go | `go get github.com/hitechcloudvn/hitechcloud-sale-ai-sdk/go` |
+| Go | `go get github.com/hitechcloudvn/hitechcloud-sale-ai-sdk/sdk/go` |
 | Java | `vn.hitechcloud:sale-ai-sdk` (Maven) |
 
 ## 3. Gọi API đầu tiên

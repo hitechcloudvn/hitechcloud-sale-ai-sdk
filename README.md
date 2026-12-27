@@ -25,7 +25,7 @@ an AI assistant, in-conversation order closing and real-time webhooks.
 | Node.js / TypeScript | `@hitechcloudvn/sale-ai-sdk` | [`sdk/nodejs`](sdk/nodejs) |
 | Python | `hitechcloud-sale-ai` | [`sdk/python`](sdk/python) |
 | PHP | `hitechcloudvn/sale-ai-sdk` (namespace `HiTechCloud\SaleAI`) | [`sdk/php`](sdk/php) |
-| Go | `github.com/hitechcloudvn/hitechcloud-sale-ai-sdk/go` | [`sdk/go`](sdk/go) |
+| Go | `github.com/hitechcloudvn/hitechcloud-sale-ai-sdk/sdk/go` | [`sdk/go`](sdk/go) |
 | Java | `vn.hitechcloud:sale-ai-sdk` | [`sdk/java`](sdk/java) |
 
 ## Features
