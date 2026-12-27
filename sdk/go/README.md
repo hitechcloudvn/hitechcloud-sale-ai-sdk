@@ -13,7 +13,7 @@ Official Go SDK for **HiTechCloud Sale AI**.
 ## Installation
 
 ```bash
-go get github.com/hitechcloudvn/hitechcloud-sale-ai-sdk/go
+go get github.com/hitechcloudvn/hitechcloud-sale-ai-sdk/sdk/go
 ```
 
 ## Quick start
